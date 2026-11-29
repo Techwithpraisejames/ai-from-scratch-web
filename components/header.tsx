@@ -5,9 +5,9 @@ import { ArrowUpRight, Menu, X } from "lucide-react";
 import { useState } from "react";
 
 const links = [
-  { label: "The journey", href: "/learn" },
-  { label: "Playground", href: "/playground" },
-  { label: "Our story", href: "/about" },
+  { label: "Course", href: "/learn" },
+  { label: "Experiments", href: "/playground" },
+  { label: "About", href: "/about" },
 ];
 export function Header() {
   const path = usePathname();
